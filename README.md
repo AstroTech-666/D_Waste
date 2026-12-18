@@ -43,15 +43,14 @@ This dataset consists of waste images grouped into 10 classes (**metal**, **glas
 
 ![Waste Dataset](./dataset.png)
 
-## REST API
-
-The REST API of the Deep Waste model can be found [here](https://github.com/sumn2u/deep-waste-rest-api).
 
 ## What next?
 
 Future improvements include expanding waste categories, improving classification accuracy, providing context-specific disposal recommendations, tracking recycling performance, and introducing multilingual support to reduce language barriers and reach a wider global audience.
 
 ## Demo
+
+[![Deep Waste](https://img.youtube.com/vi/OrLmpBDdWLk/0.jpg)](https://www.youtube.com/watch?v=OrLmpBDdWLk "Deep Waste")
 
 ## Getting Started
 
